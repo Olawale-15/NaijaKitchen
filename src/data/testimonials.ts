@@ -1,0 +1,58 @@
+import type { Testimonial } from '@/types'
+
+export const testimonials: Testimonial[] = [
+  {
+    id: '1',
+    name: 'Adaeze Okonkwo',
+    role: 'Food Blogger, Lagos',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&q=80',
+    content: 'The Amala and Ewedu here is exactly how my grandmother used to make it. Naija Kitchen has cracked the code on authentic home cooking at restaurant level. I come back every week.',
+    rating: 5,
+    date: 'March 2024',
+  },
+  {
+    id: '2',
+    name: 'Emeka Nwosu',
+    role: 'Business Executive, Abuja',
+    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&q=80',
+    content: 'Whenever I am in Lagos, Naija Kitchen is my first stop. The Isi Ewu is premium — they do not cut corners on the spices or the meat. Feels like Enugu in the heart of Lekki.',
+    rating: 5,
+    date: 'April 2024',
+  },
+  {
+    id: '3',
+    name: 'Funmilayo Balogun',
+    role: 'Event Planner',
+    avatar: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&q=80',
+    content: 'I ordered the Owambe Family Pack for my client\'s birthday dinner and it was a massive hit. 20 guests, everyone went back for seconds. Naija Kitchen never disappoints for events.',
+    rating: 5,
+    date: 'February 2024',
+  },
+  {
+    id: '4',
+    name: 'Dr. Biodun Afolabi',
+    role: 'Physician, Victoria Island',
+    avatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&q=80',
+    content: 'The Ofada Rice and Ayamase here is something else. That green stew is rich, properly spiced, and the assorted meat is always fresh. Service is fast and the ambiance is lovely.',
+    rating: 5,
+    date: 'May 2024',
+  },
+  {
+    id: '5',
+    name: 'Amaka Eze',
+    role: 'Fashion Designer, Surulere',
+    avatar: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=150&q=80',
+    content: 'The Chapman is the best in Lagos — I said what I said! And the Suya Platter is absolutely delicious. Naija Kitchen is my go-to for clients and date nights.',
+    rating: 5,
+    date: 'January 2024',
+  },
+  {
+    id: '6',
+    name: 'Kelechi Okafor',
+    role: 'Chef & Culinary Consultant',
+    avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&q=80',
+    content: 'As a professional chef, I am critical of most restaurants. But Naija Kitchen\'s egusi and pounded yam is genuinely excellent. The texture, the taste, the freshness — they are doing it properly.',
+    rating: 5,
+    date: 'June 2024',
+  },
+]
